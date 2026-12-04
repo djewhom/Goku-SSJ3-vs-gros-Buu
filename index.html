@@ -28,8 +28,8 @@
     background: var(--parchment);
     color: var(--ink);
     font-family: 'Source Serif 4', Georgia, serif;
-    font-size: 18px;
-    line-height: 1.75;
+    font-size: clamp(19px, 2.2vw, 22px);
+    line-height: 1.65;
   }
 
   /* ── HEADER ─────────────────────────────────────────── */
@@ -494,6 +494,14 @@
 .side ol.chaine li{background:var(--parchment-dark);border-radius:8px;padding:7px 10px;font-size:13.5px;line-height:1.35;position:relative;margin-bottom:18px}
 .side ol.chaine li:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-17px;transform:translateX(-50%);color:var(--accent);font-weight:700;font-size:13px}
 .side ol.chaine li:last-child{background:#fbeaea;outline:1.5px solid rgba(139,32,32,.35);margin-bottom:0}
+
+  .relecture { margin: 28px 0; padding: 20px; border-left: 4px solid #b8860b; background: #f7eedc; border-radius: 0 10px 10px 0; }
+  .relecture p { margin: 0 0 .65em; }
+  .relecture > p:last-child { margin-bottom: 0; }
+  .side, .side p { font-size: 17px; }
+  .side h4 { font-size: 20px; }
+  .manga-cite { font-size: 1em; }
+  @media (max-width: 700px) { .relecture { padding: 16px; } .relecture .side { margin: 0 0 14px; } }
 </style>
 <script src="/assets/site-nav.js?v=10" defer></script>
 <script data-goatcounter="https://dragonballogy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -860,7 +868,7 @@
         <aside class="side">
       <div class="verdict-note">
         <div class="lbl">Si l'histoire s'arrêtait là</div>
-        <h4>La fin est déjà écrite</h4>
+        <h4>Le combat a déjà son sens</h4>
         <ol class="chaine" style="--parchment-dark:rgba(255,255,255,.08)">
           <li style="color:#fff">Goku montre le SSJ3 et ne gagne pas</li>
           <li style="color:#fff">Il le dit : « je pense pas avoir pu »</li>
@@ -897,7 +905,7 @@
       </div>
     </aside>
     <p data-step="5">
-      La réplique est connue. Bien plus tard dans l'arc, Goku SSJ1 déclare à son fils :
+      Sur le Kaiōshinkai, Goku dit à Gohan qu’il aurait pu battre Gros Buu. À la première lecture, on reçoit cette réplique comme une information sur le combat passé. Le rapprochement avec sa réponse à Piccolo apparaît surtout à la relecture.
     </p>
 
     <div class="manga-cite">
@@ -910,35 +918,18 @@
       <img src="images/12-retcon-j-aurais-pu.jpg" alt="Arc Buu — La réplique qui réécrit rétroactivement le combat" style="width:100%;max-width:680px;border-radius:6px;box-shadow:0 4px 20px rgba(0,0,0,0.14);" loading="lazy">
       <figcaption style="font-family:'Share Tech Mono',monospace;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#6b5f52;margin-top:9px;">Arc Buu — La réplique qui réécrit rétroactivement le combat</figcaption>
     </figure>
-    <div class="regle" style="border-left-color:#b8860b;background:rgba(184,134,11,0.06);margin:32px 0;">
-      <strong style="font-family:'Oswald',sans-serif;letter-spacing:1px;font-size:0.85em;text-transform:uppercase;color:#b8860b;">Question analytique</strong>
-          <aside class="side">
-      <div class="card">
-        <div class="lbl">La question analytique</div>
-        <h4>Comment passer de A à B ?</h4>
-        <ul class="coche">
-          <li>Goku mentait en A : contraire à son caractère</li>
-          <li>Il s'est passé quelque chose hors-champ : rien n'est montré</li>
-        </ul>
-        <ul class="coche oui" style="margin-top:0"><li>L'auteur a changé d'avis : <strong>retcon</strong></li></ul>
-      </div>
-    </aside>
-    <p><strong>A — Face à Piccolo :</strong> Goku pense qu’il n’aurait pas pu gagner.</p>
-      <p><strong>B — Plus tard :</strong> Goku affirme qu’il aurait pu battre Gros Buu.</p>
-      <p>Entre les deux, le manga ne montre rien qui explique ce changement. C’est le retcon que défend l’article.</p>
+    <div class="relecture">
+      <aside class="side">
+        <div class="card">
+          <div class="lbl">Question analytique</div>
+          <h4>Comment passer de A à B ?</h4>
+          <p>Qu’apprend-on entre les deux scènes qui expliquerait ce changement ?</p>
+        </div>
+      </aside>
+      <p><strong>A · Devant Piccolo.</strong> Goku pense qu’il n’aurait pas pu gagner.</p>
+      <p><strong>B · Sur le Kaiōshinkai.</strong> Goku affirme qu’il aurait pu gagner.</p>
+      <p>Le manga ne montre rien entre les deux qui explique ce changement. C’est en rapprochant les répliques qu’on voit le retcon.</p>
     </div>
-
-    <p>
-      C'est ici que le récit se grippe. Cette déclaration est un <em class="concept">retcon</em> au sens précis du terme : elle réécrit rétroactivement ce que le texte avait établi, non en ajoutant un détail manquant, mais en contredisant le sens de ce qui avait été montré.
-    </p>
-
-    <p>
-      Le <strong>premier problème est narratif</strong>. Si Goku pouvait battre Gros Buu mais choisissait de ne pas le faire pour laisser la place aux jeunes, alors tout l'arc Buu devient une absurdité. Pendant que Buu massacre des milliards de personnes, que Gohan se fait écraser, que Vegeta se sacrifie, Goku dispose d'une solution et préfère observer. Ce n'est pas un passage de flambeau héroïque — c'est une inaction morale. <strong>La réplique transforme Goku en spectateur qui laisse l'humanité dans la catastrophe.</strong>
-    </p>
-
-    <p>
-      Ce n'était évidemment pas l'intention de Toriyama dans sa première écriture. Le testament narratif de Goku était limpide : <em>pour terrasser Majin Buu, il faut me dépasser.</em> Pas : <em>j'aurais pu le faire, mais je vous laisse vous débrouiller.</em>
-    </p>
 
     <h3 data-step="6">Une décision que le récit peut réviser</h3>
     <p>Toriyama a donné une issue narrative au premier combat tout en gardant la possibilité de faire revenir Goku. Quand Goku affirme plus tard qu’il aurait pu gagner, cette nouvelle réplique revient sur le rapport de force posé devant Piccolo.</p>
@@ -968,9 +959,7 @@
     </p>
 
     <div class="verdict">
-      <span class="verdict-label">Conclusion de l'analyse technique</span>
-      Si Goku ne peut pas finir Kid Buu seul même dans des conditions optimales — et que Gros Buu est à un niveau comparable — par quel mécanisme aurait-il pu finir Gros Buu seul, sans fenêtre de temps, sans Genkidama, avec une transformation qui se dégrade à chaque seconde dans le monde des vivants ? Le retcon ne propose aucune réponse. Il n'invoque aucune technique cachée, aucune réserve non révélée. Il ne tient que si l'on postule que Goku retenait délibérément son puissance maximale — ce qui est exactement la thèse adversaire que le manga ne confirme nulle part.
-    </div>
+      <span class="verdict-label">Conclusion de l'analyse technique< La réplique tardive suppose que Goku avait encore une réserve de puissance lors du premier combat. Cette réserve n’est pas montrée.</div>
 
         <aside class="side">
       <div class="card">
@@ -1099,21 +1088,7 @@
         <p>Si les enfants avaient éliminé Buu, la réponse à Piccolo aurait déjà donné son sens au combat : <b>Goku avait gagné du temps face à un adversaire qu’il jugeait trop fort pour lui.</b> Le « j’aurais pu » donne ensuite une autre lecture de cette scène. C’est le point de contact avec le dossier <a href="/Article-Shin-Kikoho/">Boosts magiques</a> : la capacité prêtée à Goku change rétrospectivement, sans qu’un gain de puissance soit montré dans le premier combat.</p>
       </div>
     </aside>
-    <p>
-      Le combat Goku SSJ3 vs Gros Buu n'est pas une égalité. C'est une <strong>mise en scène d'intention</strong> construite sur deux temps : d'abord l'icône (présentation du SSJ3, domination initiale), puis la révélation (Buu qui joue, Buu qui absorbe, Buu qui s'impatiente d'un adversaire plus fort). Toriyama orchestre les deux niveaux avec soin : Goku sort grandi visuellement, mais la narration profonde indique sans ambiguïté que le Super Saiyan 3 n'est pas une solution à la hauteur de Gros Buu.
-    </p>
-
-    <p>
-      Le débrief avec Piccolo confirme cette lecture par la voix même du héros. Et la contrainte d'énergie du SSJ3 dans le monde des vivants ancre cette limite dans la mécanique narrative du manga.
-    </p>
-
-    <p>
-      Le retcon ultérieur tente de corriger cette lecture sans en assumer les conséquences. Il échoue sur les deux fronts : narrativement (Goku qui peut agir et s'abstient est un héros moralement incohérent), et techniquement (les conditions d'une victoire sur Gros Buu n'existaient pas, comme le démontre par comparaison le combat contre Kid Buu). Il ne tient que si l'on accepte un postulat — la rétention de puissance de Goku — que le manga ne confirme à aucun moment.
-    </p>
-
-    <p style="margin-top: 1.4em; padding-top: 1.2em; border-top: 1px solid var(--border); font-style: italic; color: var(--ink-muted); font-size: 16px;">
-      Ce que Toriyama avait écrit avec l'arc Cell — un héros qui passe le flambeau et ne revient pas en arrière — était narrativement solide. Le retcon de l'arc Buu n'améliore pas ce qu'il réécrit. Il expose la couture.
-    </p>
+    <p>Le SSJ3 impressionne au début, puis Gros Buu reprend le dessus. La réponse à Piccolo donne son sens au combat : Goku a gagné du temps et passe le relais aux enfants. À la relecture, son « j’aurais pu » change le sens de ce passage de relais.</p>
   </div>
 
   <!-- FOOTER ARTICLE -->
@@ -1208,7 +1183,7 @@
 <!-- cta-discord -->
 <section class="dbz-cta">
 <style>.dbz-cta{box-sizing:border-box;width:calc(100% - 32px);max-width:760px;margin:56px auto 40px;padding:26px 24px;border-radius:16px;background:linear-gradient(160deg,#12357a,#0a1f4d);color:#fff;text-align:center;font-family:'Source Serif 4',Georgia,serif;box-shadow:0 12px 30px rgba(10,31,77,.25);border-bottom:4px solid #f5821f}.dbz-cta h3{font-family:'Oswald',sans-serif;font-size:24px;line-height:1.2;margin:0 0 8px;color:#ffc531;border:0}.dbz-cta p{margin:0 auto 18px;max-width:52ch;color:#dbe4ff;font-size:16px;line-height:1.55}.dbz-cta a.dbz-btn{display:inline-block;padding:11px 24px;border-radius:999px;background:#5865F2;color:#fff;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.02em}.dbz-cta a.dbz-btn:hover{background:#f5821f;color:#fff}</style>
-<h3>Une réaction, une objection, une théorie ?</h3>
+<h3>Qu’avez-vous remarqué à la relecture ?</h3>
 <p>Venez en débattre avec la communauté Dragonballogie sur Discord : analyses, fan art, atelier d'écriture.</p>
 <a class="dbz-btn" href="https://discord.gg/JxMAuBbpQ" target="_blank" rel="noopener">Rejoindre le Discord</a>
 </section>
