@@ -7,9 +7,9 @@
 <meta name="description" content="De la réponse à Piccolo au « j’aurais pu » du Kaiōshinkai, deux scènes révèlent comment le récit relit le combat de Goku SSJ3 contre Gros Buu.">
 <meta property="og:title" content="Goku pouvait-il vraiment battre Gros Buu ?">
 <meta property="og:description" content="La réplique qui a réécrit le combat. Deux répliques de Goku, un même combat.">
-<meta property="og:image" content="https://dragonballogy.com/Goku-SSJ3-vs-gros-Buu/images/goku-gros-buu-diptyque.webp">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://dragonballogy.com/Goku-SSJ3-vs-gros-Buu/images/buu-coup-de-poing.webp">
+<meta property="og:image:width" content="652">
+<meta property="og:image:height" content="227">
 <meta property="og:url" content="https://dragonballogy.com/Goku-SSJ3-vs-gros-Buu/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
@@ -66,18 +66,21 @@
 
   /* ── HERO ────────────────────────────────────────────── */
   .hero {
-    background: var(--ink);
-    padding: 60px 24px 50px;
+    background: linear-gradient(rgba(12, 16, 29, .55), rgba(12, 16, 29, .88)),
+                var(--ink) url("images/buu-coup-de-poing.webp") center 30% / cover no-repeat;
+    padding: clamp(60px, 8vw, 110px) 24px 50px;
     text-align: center;
     position: relative;
     overflow: hidden;
   }
-  .hero::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(ellipse at 50% 0%, rgba(184,134,11,0.15) 0%, transparent 70%);
-    pointer-events: none;
+  @media (max-width: 640px) {
+    .hero {
+      background-size: 100% auto;
+      background-position: center top;
+      background-image: linear-gradient(rgba(12, 16, 29, .45), var(--ink)),
+                        url("images/buu-coup-de-poing.webp");
+      background-repeat: no-repeat;
+    }
   }
   .hero-eyebrow {
     font-family: 'Share Tech Mono', monospace;
@@ -93,6 +96,7 @@
     font-weight: 700;
     color: #fff;
     letter-spacing: 1px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, .85);
     line-height: 1.15;
     max-width: 800px;
     margin: 0 auto 12px;
@@ -122,7 +126,7 @@
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.8);
   }
   .hero-meta .dot { color: var(--gold-light); }
 
