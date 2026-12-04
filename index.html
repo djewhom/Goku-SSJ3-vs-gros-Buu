@@ -506,6 +506,16 @@
   .side h4 { font-size: 20px; }
   .manga-cite { font-size: 1em; }
   @media (max-width: 700px) { .relecture { padding: 16px; } .relecture .side { margin: 0 0 14px; } }
+
+  .lecture-test { max-width: 620px; margin: 22px 0; padding: 16px 20px; border-left: 4px solid #b8860b; border-radius: 0 9px 9px 0; background: #f7eedc; color: #24211b; }
+  .lecture-droite { margin-left: auto; }
+  .lecture-test .lecture-label { margin: 0 0 4px; font: 600 16px 'Oswald', sans-serif; color: #775419; }
+  .lecture-test .lecture-question { margin: 0 0 10px; font-weight: 700; }
+  .lecture-test details p, .lecture-reponse p { margin: 8px 0 0; }
+  .lecture-test summary, .lecture-reponse summary { cursor: pointer; font-weight: 650; color: #654214; }
+  .lecture-test summary:focus-visible, .lecture-reponse summary:focus-visible { outline: 2px solid #775419; outline-offset: 4px; }
+  .lecture-schema { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin: 24px 0; }
+  .lecture-schema div { padding: 13px 17px; border: 1px solid #d5c6a9; border-radius: 8px; background: #fffaf0; }
 </style>
 <script src="/assets/site-nav.js?v=10" defer></script>
 <script data-goatcounter="https://dragonballogy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -802,6 +812,8 @@
       </div>
     </aside>
     <h3 id="reponse-a-piccolo">Ce que Toriyama décide à ce stade</h3>
+    <aside class="lecture-test lecture-gauche"><p class="lecture-label">Question de lecture</p><p class="lecture-question">Pourquoi faire répondre Goku ?</p><details><summary>Relire le choix de Toriyama</summary><p>Un silence aurait suspendu la réponse. Un « oui » aurait établi que Goku se croyait capable de gagner. Toriyama lui fait dire que la victoire lui paraît hors de portée. Les enfants peuvent alors prendre le relais.</p></details></aside>
+
     <figure style="max-width:680px;margin:20px auto;">
       <div style="aspect-ratio:899 / 770;overflow:hidden;border-radius:8px;background:#1a1b1e;">
         <img src="images/goku-piccolo-ch476-vo.webp" alt="Chapitre 476 en japonais. Piccolo demande à Goku s’il aurait pu vaincre Buu en poussant le SSJ3 à fond. Goku répond qu’il pense que gagner aurait probablement été impossible." width="899" height="1536" loading="lazy" style="display:block;width:100%;height:auto;">
@@ -837,6 +849,9 @@
       <span class="section-num">IV —</span>
       <h2>La logique du passage de flambeau — Arc Cell vs Arc Buu</h2>
     </div>
+    <div class="lecture-schema" aria-label="Les deux passages de relais"><div><strong>Cell</strong><br>Goku se retire → Gohan termine le combat.</div><div><strong>Buu</strong><br>Goku se retire → les enfants prennent le relais → Goku revient pour le dénouement.</div></div>
+    <aside class="lecture-test lecture-droite"><p class="lecture-label">Question de lecture</p><p class="lecture-question">Si les enfants avaient vaincu Buu, comment auriez-vous relu le premier combat ?</p><details><summary>Comparer les deux arcs</summary><p>Le retrait de Goku aurait eu le même rôle qu’à l’arc Cell : il prépare le passage de relais. Sa réponse à Piccolo suffit alors à donner un sens au combat interrompu.</p></details></aside>
+
 
         <aside class="side">
       <div class="card">
@@ -938,6 +953,7 @@
         <div class="card">
           <div class="lbl">Question analytique</div>
           <h4>Comment passer de A à B ?</h4>
+        <details class="lecture-reponse"><summary>Tester le raccord</summary><p>Quelle scène fait changer Goku d’avis sur Gros Buu ? Cherchez une information nouvelle sur ce combat précis. Le manga ne montre pas ce qui l’amène à passer du doute à la certitude.</p></details>
           <p>Qu’apprend-on entre les deux scènes qui expliquerait ce changement ?</p>
         </div>
       </aside>
