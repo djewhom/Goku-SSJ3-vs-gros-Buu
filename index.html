@@ -516,6 +516,17 @@
   .lecture-test summary:focus-visible, .lecture-reponse summary:focus-visible { outline: 2px solid #775419; outline-offset: 4px; }
   .lecture-schema { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin: 24px 0; }
   .lecture-schema div { padding: 13px 17px; border: 1px solid #d5c6a9; border-radius: 8px; background: #fffaf0; }
+
+  .relais-montage { margin: 28px 0; padding: 18px; border: 1px solid #d5c6a9; border-radius: 12px; background: #fffaf0; }
+  .relais-arc { margin: 16px 0; padding: 12px; border: 2px solid var(--arc); border-radius: 9px; }
+  .relais-cell { --arc: #18395d; }
+  .relais-buu { --arc: #642950; }
+  .relais-arc h4 { margin: 0 0 10px; color: var(--arc); font: 600 22px Oswald, sans-serif; }
+  .relais-cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; align-items: start; }
+  .relais-cases figure { margin: 0; min-width: 0; }
+  .relais-cases figcaption { padding: 8px; background: var(--arc); color: #fff; font: 600 18px/1.3 Oswald, sans-serif; border-radius: 6px 6px 0 0; }
+  .relais-case { position: relative; overflow: hidden; background: white; }
+  .relais-case img { position: absolute; display: block; max-width: none; height: auto; }
 </style>
 <script src="/assets/site-nav.js?v=10" defer></script>
 <script data-goatcounter="https://dragonballogy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -864,13 +875,12 @@
     <aside class="lecture-test lecture-droite"><p class="lecture-label">Question de lecture</p><p class="lecture-question">Si les enfants avaient vaincu Buu, comment auriez-vous relu le premier combat ?</p><details><summary>Comparer les deux arcs</summary><p>Le retrait de Goku aurait eu le même rôle qu’à l’arc Cell : il prépare le passage de relais. Sa réponse à Piccolo suffit alors à donner un sens au combat interrompu.</p></details></aside>
 
 
-        <aside class="side">
-      <div class="card">
-        <div class="lbl">Le montage</div>
-        <button class="zoom" type="button" data-src="images/09-montage-cell-vs-buu.jpg"><img src="images/09-montage-cell-vs-buu.jpg" alt="Arc Cell contre arc Buu, montage annoté"><span>Cliquer pour agrandir</span></button>
-        <p style="margin-top:8px">Les deux arcs en miroir : même départ, deux fins différentes.</p>
-      </div>
-    </aside>
+    <div class="relais-montage" id="montage-cell-buu">
+      <h3>Cell et Buu : le passage de relais</h3>
+      <section class="relais-arc relais-cell"><h4>Arc Cell</h4><div class="relais-cases"><figure><figcaption>Goku passe le relais</figcaption><div class="relais-case" style="aspect-ratio:390/189"><img src="images/09-montage-cell-vs-buu.jpg" alt="Goku passe le relais, extrait du manga" loading="lazy" style="width:307.6923076923077%;left:-1.794871794871795%;top:-49.20634920634921%"></div></figure><figure><figcaption>Goku guide Gohan</figcaption><div class="relais-case" style="aspect-ratio:388/241"><img src="images/09-montage-cell-vs-buu.jpg" alt="Goku guide Gohan, extrait du manga" loading="lazy" style="width:309.2783505154639%;left:-104.89690721649484%;top:-27.800829875518673%"></div></figure><figure><figcaption>Gohan porte le coup final</figcaption><div class="relais-case" style="aspect-ratio:251/315"><img src="images/09-montage-cell-vs-buu.jpg" alt="Gohan porte le coup final, extrait du manga" loading="lazy" style="width:478.0876494023904%;left:-348.20717131474106%;top:-9.523809523809524%"></div></figure></div></section>
+<section class="relais-arc relais-buu"><h4>Arc Buu</h4><div class="relais-cases"><figure><figcaption>Goku doute de pouvoir gagner</figcaption><div class="relais-case" style="aspect-ratio:357/316"><img src="images/09-montage-cell-vs-buu.jpg" alt="Goku doute de pouvoir gagner, extrait du manga" loading="lazy" style="width:336.1344537815126%;left:-6.442577030812325%;top:-107.9113924050633%"></div></figure><figure><figcaption>Buu change de forme</figcaption><div class="relais-case" style="aspect-ratio:387/130"><img src="images/09-montage-cell-vs-buu.jpg" alt="Buu change de forme, extrait du manga" loading="lazy" style="width:310.07751937984494%;left:-105.16795865633075%;top:-333.84615384615387%"></div></figure><figure><figcaption>Goku affirme qu’il aurait pu gagner</figcaption><div class="relais-case" style="aspect-ratio:389/226"><img src="images/09-montage-cell-vs-buu.jpg" alt="Goku affirme qu’il aurait pu gagner, extrait du manga" loading="lazy" style="width:308.48329048843186%;left:-206.68380462724934%;top:-170.79646017699116%"></div></figure></div></section>
+      <p><a href="images/09-montage-cell-vs-buu.jpg">Voir le montage original en grand</a></p>
+    </div>
     <p data-step="4">
       Pour comprendre la fin que cette scène rendait possible dans l’arc Buu, il faut lire l'arc Cell comme modèle. Les deux arcs partagent la même structure narrative de départ : Goku, qui ne peut pas vaincre le grand méchant lui-même, passe le flambeau à la génération suivante.
     </p>
